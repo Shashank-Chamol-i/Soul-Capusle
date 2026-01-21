@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  background: white;
+  color: #333;
+  display: 100vh;
+}
+
+/* Navbar */
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 1rem 2rem;
+}
+
+.logo img {
+  max-height: 75px ;
+  object-fit: cover;
+  border-radius: 75%;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  
+}
+
+.nav-list li {
+  margin: 0 15px;
+}
+
+.nav-list li a {
+  text-decoration: none;
+  color: gray;
+  
+
+  transition: color 0.3s;
+}
+
+.nav-list li a:hover {
+  color: #ff9800;
+}
+
+.buttons button {
+  margin-left: 10px;
+  padding: 8px 16px;
+  height: 42px;
+  border: none;
+  cursor: pointer;
+  border-radius: 28px;
+  font-weight: bold;
+}
+
+.registerButton , .loginButton{
+  background: #97d9e5;
+  color: black;
+  font-weight: 400;
+}
+
+
+
+/* Main Section */
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem 2rem;
+}
+
+
+
+.content h1 {
+  font-weight: 700;
+  font-size: 85px;
+  line-height: 100px;
+  color:rgba(33, 53, 71);
+}
+
+.content p {
+  margin-top: 2rem;
+  margin-bottom : 2rem;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.content-button button {
+  margin-right: 15px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 22px;
+  border: none;
+  cursor: pointer;
+}
+
+.b1 ,.b2{
+  background: black;
+  color: white;
+  
+}
+
+
+.contentImage img {
+  width: 400px;
+  border-radius: 10px;
+}
